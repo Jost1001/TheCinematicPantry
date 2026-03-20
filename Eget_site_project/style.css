@@ -1,0 +1,655 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  height: auto;
+  display: block;
+}
+
+/*************** Fonte *********************/
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  /* font-optical-sizing: auto; */
+  font-weight: 400;
+  font-style: normal;
+}
+
+.anonymous-pro-regular {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.anonymous-pro-bold {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.anonymous-pro-regular-italic {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.anonymous-pro-bold-italic {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/************* header ikoner ***************/
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  background-color: rgba(20, 16, 16, 0.975);
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+.index_header {
+  display: flex;
+  justify-content: end;
+}
+
+.right {
+  width: 25px;
+}
+
+.header_logo {
+  width: 50px;
+  place-content: center;
+}
+.header_ikoner {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+}
+.header_menu {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.burger_mobile {
+  padding-top: 9px;
+}
+.burger_menu {
+  display: flex;
+  list-style: none;
+  margin: -5px;
+  padding: 0;
+  font-size: 18px;
+}
+.burger_menu li {
+  margin-right: 40px;
+}
+
+.burger_menu li:last-child {
+  margin-right: 0;
+}
+
+.burger_menu a {
+  display: block;
+  padding: 10px;
+  color: #141010;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: start;
+  white-space: nowrap;
+}
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #915c02;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+@media screen and (max-width: 800px) {
+  .burger_menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .burger_menu {
+    display: block;
+    background-color: #915c02;
+    position: absolute;
+    top: 46px;
+    left: 5px;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(227, 21, 21, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .burger_menu li {
+    margin: 10px 20px;
+  }
+  nav.active .burger_menu a {
+    font-size: 24px;
+  }
+}
+
+/************** generelle ting ***********/
+.title {
+  width: auto;
+  padding: 10px;
+  text-align: center;
+  background-color: #262623;
+  /* color: #6c2c10; */
+}
+.folde_menu {
+  display: none;
+}
+.header_punkter {
+  display: none;
+}
+.gradient-text {
+  background: linear-gradient(#634615, #c98f2b, #634615);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.background {
+  background-color: #1e1e1e;
+}
+
+.icon {
+  display: flex;
+  margin-left: auto;
+  max-width: 400px;
+  place-content: flex-end;
+  padding: 10px;
+}
+
+.back {
+  color: #f98c14;
+  padding-left: 30px;
+  padding-top: 20px;
+}
+a {
+  text-decoration: none;
+}
+
+.for:hover {
+  background-color: rgba(201, 143, 43, 0.38);
+}
+.hoved:hover {
+  background-color: rgba(201, 143, 43, 0.38);
+}
+.des:hover {
+  background-color: rgba(201, 143, 43, 0.38);
+}
+.sna:hover {
+  background-color: rgba(201, 143, 43, 0.38);
+}
+.te:hover {
+  background-color: rgba(201, 143, 43, 0.38);
+}
+.fandt:hover {
+  background-color: rgba(201, 143, 43, 0.38);
+}
+.faq:hover {
+  background-color: rgba(201, 143, 43, 0.38);
+}
+/* figcaption {
+  color: #634615;
+} */
+
+/*************** Forside **************/
+.site_name {
+  background: linear-gradient(#634615 1%, #eb9706 21%, #634615 30%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  text-align: center;
+  padding-bottom: 70px;
+}
+.menu_punkt .forside_grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 270px;
+  margin: 0 auto;
+  text-align: center;
+  /* padding-bottom: 40px; */
+}
+
+.forret,
+.hovedret,
+.dessert,
+.menu,
+.snacks {
+  border: 1.6px solid #c98f2b;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-size: 12px;
+}
+.forret:hover,
+.hovedret:hover,
+.dessert:hover,
+.menu:hover,
+.snacks:hover {
+  color: #351104;
+  background-color: #c98f2b;
+  font-weight: bold;
+}
+
+.biglogo {
+  padding-block: 20px;
+  padding-inline: 170px;
+  margin: auto;
+}
+.inspiration {
+  color: rgba(249, 140, 20, 0.58);
+  display: flex;
+  place-content: center;
+  padding-bottom: 40px;
+  font-size: 14px;
+}
+.search {
+  display: flex;
+  flex-direction: row;
+  padding-bottom: 70px;
+  place-content: center;
+}
+#search {
+  width: 420px;
+  height: 40px;
+  font-size: 16px;
+  padding: 0 15px;
+  border-radius: 20px;
+  border: none;
+  background-color: #464641;
+  color: #dbdbdb;
+}
+.menu_punkt {
+  color: #c98f2b;
+  font-family: "Montserrat";
+  padding-bottom: 40px;
+}
+.menu {
+  grid-column: 1/-1;
+  justify-self: center;
+  width: 120px;
+}
+/*************** Valgte film ***************/
+
+.linje {
+  display: flex;
+  justify-content: space-between;
+}
+.remy img {
+  width: 150px;
+  height: auto;
+  margin: auto;
+  padding-bottom: 10px;
+}
+
+.info {
+  color: #c3c3c3;
+  text-align: center;
+}
+.info .movie {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: x-large;
+}
+
+.info .year {
+  font-family: "Montserrat";
+  font-weight: 200;
+  font-size: small;
+}
+
+.retter_film {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: #b87d18;
+  padding-block: 30px;
+}
+.opskrifter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 0;
+  padding-bottom: 50px;
+  place-items: center;
+  padding-left: 30px;
+  padding-bottom: 20px;
+  div {
+    width: 80%;
+    margin-inline: auto;
+  }
+  img {
+    width: 100%;
+    aspect-ratio: 2/1;
+    align-items: center;
+    display: block;
+  }
+  a {
+    text-decoration: none;
+  }
+}
+.remy1 {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: #b87d18;
+  text-decoration: none;
+}
+.suppe {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: #b87d18;
+}
+.ego2 {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: #b87d18;
+}
+/* .ratadish3 {
+  padding-left: 30px;
+} */
+/************* Valgte opskrift **************/
+.opskrift {
+  width: 200px;
+  height: auto;
+  margin: auto;
+}
+
+p {
+  color: #d9d9d9;
+  max-width: 65ch;
+  font-size: 14px;
+  font-family: "Montserrat";
+  padding-inline: 20px;
+}
+.p {
+  padding-top: 14px;
+  font-size: 10px;
+}
+.opskrift_link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: fit-content;
+  padding-bottom: 90px;
+  padding-top: 20px;
+  padding-left: 20px;
+  margin: 30px;
+  gap: 10px;
+  .opskrift_knap {
+    color: #351104;
+    background-color: #c98f2b;
+    width: 70px;
+    text-align: center;
+  }
+  .opskrift_web {
+    width: 130px;
+    height: auto;
+    /* margin: 40px 0; */
+  }
+}
+.rata1 {
+  text-align: center;
+  color: #b87d18;
+  padding-bottom: 4px;
+}
+.confit {
+  text-align: center;
+  color: #b87d18;
+  padding-bottom: 20px;
+}
+
+/************* Footer **************/
+
+footer {
+  background-color: rgba(20, 16, 16, 0.975);
+  display: flex;
+  justify-content: space-between;
+}
+.footer_name {
+  background: #ae6f02fe;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 1rem;
+}
+.slogan {
+  color: #b87d18;
+  font-family: "Montserrat";
+  font-size: x-small;
+  font-style: italic;
+}
+.mini_logo {
+  width: 49px;
+  padding: 2px;
+}
+.footer_menu {
+  color: #ffffff;
+  text-align: center;
+  padding-block: 15px;
+}
+
+.socials {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-right: 10px;
+}
+.social {
+  width: 25px;
+}
+
+/**************** Desktop ****************/
+@media (min-width: 800px) {
+  .menu_punkt .forside_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 750px;
+    margin: 20px auto;
+    text-align: center;
+    .menu {
+      width: 180px;
+    }
+  }
+  .opskrifter {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-bottom: 200px;
+    place-items: center;
+    padding-left: 30px;
+    div {
+      width: 50%;
+      margin-inline: auto;
+    }
+  }
+  .biglogo {
+    padding-block: 20px;
+    padding-inline: 600px;
+    margin: auto;
+  }
+  .site_name {
+    background: linear-gradient(#634615 15%, #eb9706 46%, #634615 53%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+    text-align: center;
+    padding-bottom: 30px;
+    font-size: 46px;
+  }
+  .forret,
+  .hovedret,
+  .dessert,
+  .menu,
+  .snacks {
+    font-size: 14px;
+    padding-block: 3px;
+  }
+  .back {
+    padding-left: 180px;
+    font-size: 17px;
+  }
+  .folde_menu {
+    display: block;
+    background-color: #915c02;
+    font-family: "Montserrat";
+    font-weight: 600;
+    width: fit-content;
+    max-width: 15ch;
+    line-height: 33px;
+    padding-top: 10px;
+    padding-left: 6px;
+    .fandt {
+      line-height: 20px;
+    }
+    .te {
+      line-height: 60px;
+    }
+    .faq {
+      line-height: 40px;
+    }
+  }
+  .retter_film {
+    padding-left: 60px;
+    padding-top: 100px;
+  }
+  .remy img {
+    width: 190px;
+  }
+  .footer_menu {
+    display: flex;
+    /* flex-direction: row; */
+    justify-content: space-evenly;
+    padding-block: 32px;
+    gap: 240px;
+  }
+  .burger_mobile {
+    display: none;
+  }
+  .header_punkter {
+    display: flex;
+    gap: 190px;
+    list-style: none;
+    color: #c98f2b;
+    .one,
+    .two,
+    .three,
+    .four {
+      border: 1.6px solid #c98f2b;
+      font-family: "Montserrat";
+      font-weight: bold;
+      font-size: 18px;
+      padding-inline: 20px;
+      padding-block: 6px;
+    }
+    .one:hover,
+    .two:hover,
+    .three:hover,
+    .four:hover {
+      color: #351104;
+      background-color: #c98f2b;
+      font-family: "Montserrat";
+      font-weight: bold;
+    }
+  }
+  .opskrift {
+    /* padding-top: 30px; */
+    width: 400px;
+    padding-bottom: 10px;
+  }
+  .rata1 {
+    font-size: 30px;
+  }
+  .confit {
+    font-size: 18px;
+  }
+
+  .lineup {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 54px;
+    max-width: 930px;
+    margin: 0 auto;
+    padding-top: 60px;
+    .opskrift_link {
+      padding-top: 0;
+      margin: 10px;
+      padding-left: 40px;
+      gap: 15px;
+    }
+    p {
+      font-size: 16px;
+    }
+    .p {
+      font-size: 13px;
+    }
+    .opskrift_web {
+      width: 150px;
+    }
+  }
+  .header_logo {
+    width: 65px;
+  }
+}
+
+/******************** Themes ***********************/
+/* Dark mode */
+/* body.dark {
+  background-color: #1e1e1e;
+  color: white;
+} */
+
+/* Light mode */
+/* body.light {
+  background-color: #ffe5b6;
+  color: white;
+}
+body.light header {
+  background-color: #322b2b;
+} */
